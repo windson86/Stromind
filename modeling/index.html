@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="robots" content="noindex,nofollow,noarchive">
+<title>Stromind Modeling</title>
+<meta name="description" content="Stromind Modeling. Applications are currently closed.">
+<style>
+:root{--ink:#22202a;--muted:#696573;--line:#e7e2e8;--plum:#613a61;--plum-dark:#39243d;--rose:#c9909f;--paper:#f8f6f5;--white:#fff;--green:#28745b;--shadow:0 20px 60px rgba(48,30,48,.09)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--plum)}
+main{max-width:1120px;margin:26px auto 60px;padding:0 20px}
+.brandbar{display:flex;align-items:center;justify-content:space-between;padding:4px 3px 17px}
+.brand{font-size:.86rem;font-weight:800;letter-spacing:.16em;color:var(--plum-dark)}
+.brand span{font-weight:500;letter-spacing:.12em;color:var(--muted);margin-left:8px}
+.top-note{font-size:.84rem;color:var(--muted)}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:390px;border-radius:24px;background:#54404f;box-shadow:var(--shadow);display:flex;align-items:flex-end;padding:clamp(28px,6vw,64px);color:#fff}
+.hero:before{content:"";position:absolute;z-index:-2;inset:-10px;background:url("studio-bg.jpg") center 42%/cover no-repeat;filter:blur(2px);transform:scale(1.025)}
+.hero:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(34,21,38,.87) 0%,rgba(43,29,45,.66) 53%,rgba(43,29,45,.24) 100%)}
+.hero-copy{max-width:650px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.12);padding:7px 12px;border-radius:999px;font-size:.75rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
+.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#e6b7c4}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(2.5rem,7vw,4.7rem);line-height:1.04;letter-spacing:-.035em;margin:18px 0 15px}
+.hero p{max-width:570px;color:rgba(255,255,255,.89);font-size:1.05rem;margin:0}
+.hero-caption{position:absolute;right:18px;bottom:14px;max-width:225px;text-align:right;font-size:.7rem;line-height:1.35;color:rgba(255,255,255,.82);background:rgba(32,20,34,.42);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 10px;backdrop-filter:blur(5px)}
+.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 30px}
+.trust{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 16px;display:flex;align-items:center;gap:11px;color:#514c59;font-size:.9rem}
+.trust b{color:var(--plum)}
+.trust-icon{width:27px;height:27px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;background:#f5edf2;color:var(--plum);font-weight:800}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start}
+.card,.side-card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+.card{padding:clamp(22px,4vw,38px)}
+.side-card{padding:23px;position:sticky;top:18px}
+.section-heading{display:flex;gap:14px;align-items:flex-start;margin:0 0 20px}
+.step{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:50%;background:#f2e9f0;color:var(--plum);font-weight:800}
+h2{font:500 1.55rem/1.2 Georgia,"Times New Roman",serif;margin:0 0 5px;color:#322638}
+.section-heading p{font-size:.91rem;color:var(--muted);margin:0}
+.divider{height:1px;background:var(--line);margin:25px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label.field{display:block;font-size:.9rem;font-weight:700;color:#393542}
+input[type=text],input[type=email],select{display:block;width:100%;margin-top:7px;padding:12px 13px;border:1px solid #d8d1da;border-radius:10px;background:#fff;color:var(--ink);font:inherit;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus{outline:0;border-color:var(--plum);box-shadow:0 0 0 3px rgba(97,58,97,.12)}
+select{appearance:auto;cursor:pointer}
+input::placeholder{color:#99939e}
+.hint{font-size:.86rem;color:var(--muted);margin:7px 0}
+.photo{border:1px solid var(--line);border-radius:15px;padding:18px;margin:14px 0;background:linear-gradient(145deg,#fff 60%,#fbf7f9)}
+.photo-head{display:flex;align-items:flex-start;gap:12px}
+.photo-number{font-size:.73rem;letter-spacing:.1em;text-transform:uppercase;color:var(--plum);font-weight:800}
+.photo h3{font-size:1rem;margin:1px 0 4px}
+.photo p{color:var(--muted);font-size:.88rem;margin:0 0 12px}
+.upload-control{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}
+.file-picker{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 17px;border:1px solid #d9c9d8;border-radius:11px;background:#f8f1f7;color:var(--plum-dark);font-weight:750;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.file-picker:hover{background:#f1e6f0;border-color:var(--rose);transform:translateY(-1px)}
+.file-picker:focus-within{outline:3px solid rgba(97,58,97,.2);outline-offset:2px}
+.file-picker input[type=file]{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.upload-icon{font-size:1.15rem;line-height:1}
+.file-name{color:var(--muted);font-size:.87rem;overflow-wrap:anywhere}
+.preview{display:none;width:120px;height:120px;object-fit:cover;border-radius:12px;margin-top:12px;border:1px solid var(--line)}
+.check{display:flex;gap:11px;align-items:flex-start;margin:14px 0;color:#46414d;font-size:.9rem}
+.check input{accent-color:var(--plum);margin:5px 0 0;flex:0 0 auto;width:16px;height:16px}
+.notice{border:1px solid #e7dce6;background:#faf5f8;border-radius:13px;padding:16px 17px;color:#514955;font-size:.91rem}
+.notice strong{color:#352638}
+.privacy{font-size:.84rem;line-height:1.6}
+button{width:100%;margin-top:17px;background:var(--plum);color:#fff;border:0;border-radius:11px;padding:15px 20px;font:700 1rem system-ui;cursor:pointer;box-shadow:0 8px 18px rgba(97,58,97,.18);transition:transform .15s,background .15s}
+button:hover{background:var(--plum-dark);transform:translateY(-1px)}
+button:disabled{opacity:.58;cursor:not-allowed;transform:none}
+.preview-banner{margin:0 0 14px;padding:12px 16px;border:1px solid #dec98f;border-radius:12px;background:#fff8e4;color:#594916;font-size:.92rem}
+input:disabled,select:disabled{background:#f5f3f5;color:#77717c;cursor:not-allowed}
+.file-picker:has(input:disabled){opacity:.58;cursor:not-allowed;transform:none}
+.error{color:#a01828;font-weight:650;margin:12px 0}
+.small{font-size:.82rem}
+.side-card h2{font-size:1.36rem}
+.side-card p{font-size:.9rem;color:var(--muted)}
+.side-list{padding:0;list-style:none;margin:17px 0}
+.side-list li{display:flex;gap:10px;margin:12px 0;font-size:.88rem;color:#514c59}
+.side-list li:before{content:"✓";display:grid;place-items:center;background:#eef5f0;color:var(--green);font-weight:800;width:21px;height:21px;flex:0 0 21px;border-radius:50%}
+.side-note{border-top:1px solid var(--line);padding-top:15px;font-size:.8rem!important}
+footer{text-align:center;color:#817b86;font-size:.79rem;padding:25px 12px 0}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.side-card{position:static;grid-row:1}.trust-row{grid-template-columns:1fr}.trust{padding:11px 14px}.hero{min-height:330px}.hero-caption{max-width:200px;text-align:right}}
+@media(max-width:560px){main{padding:0 12px;margin-top:12px}.brandbar{align-items:flex-start;gap:8px;flex-direction:column}.hero{min-height:385px;border-radius:18px;padding:26px 22px 60px}.hero:after{background:linear-gradient(90deg,rgba(34,21,38,.88),rgba(43,29,45,.56))}.hero-caption{right:12px;bottom:10px;max-width:calc(100% - 24px)}.grid{grid-template-columns:1fr}.card{padding:21px 17px}.side-card{padding:19px}}
+</style>
+</head>
+<body>
+<main>
+<header class="brandbar">
+  <div class="brand">STROMIND <span>MODELING AGENCY</span></div>
+  <div class="top-note">APPLICATIONS CURRENTLY CLOSED</div>
+</header>
+
+<div class="preview-banner" role="status"><strong>Applications are currently closed.</strong> Please do not send photos or personal documents.</div>
+<section class="hero" aria-label="Fashion modeling studio">
+  <div class="hero-copy">
+    <span class="eyebrow">New talent · Private application</span>
+    <h1>Your next chapter<br>starts with a portfolio.</h1>
+    <p>Explore a lingerie modeling opportunity with a clear, consent-led process. Applications are currently closed. Nothing is published without separate approval.</p>
+  </div>
+  <span class="hero-caption">Illustrative studio image · not an agency roster</span>
+</section>
+
+<div class="trust-row" aria-label="Application information">
+  <div class="trust"><span class="trust-icon">18+</span><span><b>Adults only</b><br>Applicants must be 18 or older.</span></div>
+  <div class="trust"><span class="trust-icon">⌑</span><span><b>Private review</b><br>Your photos are not posted automatically.</span></div>
+  <div class="trust"><span class="trust-icon">✓</span><span><b>Your approval matters</b><br>Review the final profile before publication.</span></div>
+</div>
+
+<div class="layout">
+<section class="card" aria-labelledby="application-status"><div class="section-heading"><span class="step">i</span><div><h2 id="application-status">Application status</h2><p>No applications are accepted on this page.</p></div></div></section>
+
+
+</div>
+
+<footer>STROMIND · <a href="mailto:info@stromind.de">info@stromind.de</a></footer>
+</main>
+
+</body>
+</html>
